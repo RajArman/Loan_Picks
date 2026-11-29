@@ -125,8 +125,15 @@ RSC and Supabase counts were equal in every run, and every run ended on the corr
 300 ms sends one more request than 500 ms because a hesitation between 300 and 500 ms settles the input early;
 it was chosen for responsiveness, not to cut requests. Results depend on typing speed. Raw data is in `benchmark/results/`.
 
+## 🔒 Security and CI
+
+- **Next.js:** upgraded from 14.2.5 to 14.2.35 (the last 14.x release), and `npm audit fix` applied for non-breaking updates. Production advisories went from 15 to 7, and the critical `seroval` issue is fixed.
+- **Image optimizer:** disabled (`images.unoptimized`). The remaining critical Next 14 advisories are remote-code-execution bugs in the Image Optimization API, plus one that only affects Windows-hosted servers. With the optimizer off, `/_next/image` returns 404 on the live Vercel (Linux) deployment, so none of them are reachable there.
+- **Still open, documented:** high and moderate Next.js advisories that are fixed only in 15.5+, and the `ai` (v2) and `zod` (v3) fixes. All require major upgrades.
+- **CI:** GitHub Actions (`.github/workflows/ci.yml`) runs install, type-check, lint, the 68 tests and a production build on every push and PR. It needs no secrets.
+
 ## 🙏 Credits
 
 - **Original project:** [Ayush Kakkar](https://github.com/Ayu456sh) ([Ayu456sh/Loan_Picks](https://github.com/Ayu456sh/Loan_Picks)): Next.js dashboard UI, filters, Supabase schema, AI chat and badge logic.
-- **Extended by Arman Raj:** fictional 22-product catalogue as a single data source, fixed seed (`jsonb`) and the Zod timestamp check that rejected every Supabase row, EMI calculator with repayment breakdown, eligibility checks and cost-ranked recommendations, search sanitising, 300 ms shared debounce with URL de-duplication, the filter request benchmark, the catalogue-grounded Gemini assistant with a fabrication guard and two-mode fallback (secondary model → rule-based), and the project's first tests (Vitest, Testing Library, PostgreSQL via PGlite).
+- **Extended by Arman Raj:** fictional 22-product catalogue as a single data source, fixed seed (`jsonb`) and the Zod timestamp check that rejected every Supabase row, EMI calculator with repayment breakdown, eligibility checks and cost-ranked recommendations, search sanitising, 300 ms shared debounce with URL de-duplication, the filter request benchmark, the catalogue-grounded Gemini assistant with a fabrication guard and two-mode fallback (secondary model → rule-based), security patching, CI and the Vercel deployment, and the project's first tests (Vitest, Testing Library, PostgreSQL via PGlite).
 
