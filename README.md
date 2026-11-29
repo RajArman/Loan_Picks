@@ -1,6 +1,10 @@
-# Loan Picks Dashboard (Frontend Intern Mission)
+# Loan Picks
 
 A Next.js web application that allows users to explore personalized loan products, ask questions via an AI chatbot (powered by Gemini), and view a filtered list of all loan options.
+
+**Live demo:** [loan-picks-dun.vercel.app](https://loan-picks-dun.vercel.app)
+
+> Extended from [Ayush Kakkar](https://github.com/Ayu456sh)'s original project ([Ayu456sh/Loan_Picks](https://github.com/Ayu456sh/Loan_Picks)). See [Credits](#-credits) for who built what.
 
 ## 🏗 Architecture
 
@@ -15,7 +19,7 @@ A Next.js web application that allows users to explore personalized loan product
 ### Installation
 1.  **Clone the repository:**
     ```bash
-    git clone <your-repo-url>
+    git clone https://github.com/RajArman/Loan_Picks.git
     cd Loan_Picks
     ```
 
@@ -30,8 +34,8 @@ A Next.js web application that allows users to explore personalized loan product
     NEXT_PUBLIC_SUPABASE_URL=your_supabase_url
     NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
     
-    # Required for AI Chat
-    GOOGLE_GENERATIVE_AI_API_KEY=your_gemini_api_key
+    # Server-only; without it the assistant uses rule-based answers
+    GEMINI_API_KEY=your_gemini_api_key
     ```
 
 4.  **Run the development server:**
