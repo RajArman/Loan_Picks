@@ -4,8 +4,6 @@ A Next.js web application that allows users to explore personalized loan product
 
 **Live demo:** [loan-picks-dun.vercel.app](https://loan-picks-dun.vercel.app)
 
-> Extended from [Ayush Kakkar](https://github.com/Ayu456sh)'s original project ([Ayu456sh/Loan_Picks](https://github.com/Ayu456sh/Loan_Picks)). See [Credits](#-credits) for who built what.
-
 ## 🏗 Architecture
 
 ![Loan Picks Architecture](public/architecture.png)
@@ -135,9 +133,3 @@ it was chosen for responsiveness, not to cut requests. Results depend on typing 
 - **Image optimizer:** disabled (`images.unoptimized`). The remaining critical Next 14 advisories are remote-code-execution bugs in the Image Optimization API, plus one that only affects Windows-hosted servers. With the optimizer off, `/_next/image` returns 404 on the live Vercel (Linux) deployment, so none of them are reachable there.
 - **Still open, documented:** high and moderate Next.js advisories that are fixed only in 15.5+, and the `ai` (v2) and `zod` (v3) fixes. All require major upgrades.
 - **CI:** GitHub Actions (`.github/workflows/ci.yml`) runs install, type-check, lint, the 68 tests and a production build on every push and PR. It needs no secrets.
-
-## 🙏 Credits
-
-- **Original project:** [Ayush Kakkar](https://github.com/Ayu456sh) ([Ayu456sh/Loan_Picks](https://github.com/Ayu456sh/Loan_Picks)): Next.js dashboard UI, filters, Supabase schema, AI chat and badge logic.
-- **Extended by Arman Raj:** fictional 22-product catalogue as a single data source, fixed seed (`jsonb`) and the Zod timestamp check that rejected every Supabase row, EMI calculator with repayment breakdown, eligibility checks and cost-ranked recommendations, search sanitising, 300 ms shared debounce with URL de-duplication, the filter request benchmark, the catalogue-grounded Gemini assistant with a fabrication guard and two-mode fallback (secondary model → rule-based), security patching, CI and the Vercel deployment, and the project's first tests (Vitest, Testing Library, PostgreSQL via PGlite).
-
