@@ -8,13 +8,16 @@ import { formatCurrency, formatPercentage } from '@/lib/utils';
 import Image from 'next/image';
 import Link from 'next/link';
 import { ChatSheet } from '@/components/chat/chat-sheet';
+import { EmiBreakdown } from './emi-breakdown';
+import type { BorrowerProfile } from '@/lib/loans/eligibility';
 
 
 interface LoanCardProps {
   loan: Product;
+  profile?: BorrowerProfile;
 }
 
-export function LoanCard({ loan }: LoanCardProps) {
+export function LoanCard({ loan, profile }: LoanCardProps) {
   return (
     <Card className="flex flex-col h-full hover:shadow-lg transition-shadow duration-200">
       <CardHeader className="flex flex-row items-center gap-4 pb-2">
@@ -63,6 +66,8 @@ export function LoanCard({ loan }: LoanCardProps) {
             </div>
         </div>
         
+        <EmiBreakdown loan={loan} profile={profile} />
+
         {/* Dynamic Badges */}
         <div className="flex flex-wrap gap-2 pt-2">
             {loan.rate_apr < 11 && (

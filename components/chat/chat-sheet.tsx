@@ -84,7 +84,7 @@ export function ChatSheet({ loan, trigger }: ChatSheetProps) {
                     <Avatar className="w-8 h-8 flex items-center justify-center border bg-background">
                         {m.role === 'user' ? <User className="w-5 h-5 text-muted-foreground" /> : <Bot className="w-5 h-5 text-primary" />}
                     </Avatar>
-                    <div className={`p-3 rounded-lg text-sm max-w-[80%] ${
+                    <div className={`p-3 rounded-lg text-sm max-w-[80%] whitespace-pre-wrap ${
                         m.role === 'user' 
                         ? 'bg-primary text-primary-foreground' 
                         : 'bg-background border shadow-sm'

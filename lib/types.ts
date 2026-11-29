@@ -3,7 +3,7 @@ import { z } from 'zod';
 // --- 1. User Schema ---
 export const UserSchema = z.object({
   id: z.string().uuid(),
-  created_at: z.string().datetime().or(z.date()),
+  created_at: z.string().datetime({ offset: true }).or(z.date()), // PostgREST returns +00:00 offsets
   email: z.string().email(),
   full_name: z.string().nullable().optional(),
   phone_number: z.string().nullable().optional(),
@@ -16,7 +16,7 @@ export type User = z.infer<typeof UserSchema>;
 // --- 2. Product (Loan) Schema ---
 export const ProductSchema = z.object({
   id: z.string().uuid(),
-  created_at: z.string().datetime().or(z.date()),
+  created_at: z.string().datetime({ offset: true }).or(z.date()), // PostgREST returns +00:00 offsets
   name: z.string().min(1, "Name is required"),
   description: z.string().nullable().optional(),
   provider_name: z.string().min(1, "Provider name is required"),
@@ -47,7 +47,7 @@ export const ChatMessageRoleEnum = z.enum(['user', 'assistant']);
 
 export const AIChatMessageSchema = z.object({
   id: z.string().uuid(),
-  created_at: z.string().datetime().or(z.date()),
+  created_at: z.string().datetime({ offset: true }).or(z.date()), // PostgREST returns +00:00 offsets
   user_id: z.string().uuid().nullable().optional(), // Nullable in case of guest chat or deleted user
   product_id: z.string().uuid().nullable().optional(),
   role: ChatMessageRoleEnum,
