@@ -1,0 +1,445 @@
+{
+  "_notice": "ILLUSTRATIVE DATA ONLY. All lenders and products are fictional; rates and terms are examples, not offers.",
+  "products": [
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000001",
+      "name": "Aurora Everyday Personal Loan",
+      "provider_name": "Aurora Finance",
+      "description": "Personal loan for salaried applicants with quick digital approval.",
+      "logo_url": "https://placehold.co/100x100?text=AF",
+      "apply_link": null,
+      "rate_apr": 10.25,
+      "processing_fee_percentage": 1.0,
+      "min_credit_score": 720,
+      "min_amount": 50000,
+      "max_amount": 2500000,
+      "min_income": 25000,
+      "tenure_months_min": 12,
+      "tenure_months_max": 60,
+      "features": [
+        "Digital Process",
+        "No Collateral"
+      ]
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000002",
+      "name": "Aurora Home Advantage",
+      "provider_name": "Aurora Finance",
+      "description": "Home loan for first-time buyers with long repayment terms.",
+      "logo_url": "https://placehold.co/100x100?text=AF",
+      "apply_link": null,
+      "rate_apr": 8.45,
+      "processing_fee_percentage": 0.5,
+      "min_credit_score": 700,
+      "min_amount": 500000,
+      "max_amount": 10000000,
+      "min_income": 40000,
+      "tenure_months_min": 60,
+      "tenure_months_max": 360,
+      "features": [
+        "Long Tenure",
+        "Balance Transfer"
+      ]
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000003",
+      "name": "Bluepeak Flexi Credit",
+      "provider_name": "Bluepeak Bank",
+      "description": "Flexible personal credit line with part-prepayment.",
+      "logo_url": "https://placehold.co/100x100?text=BB",
+      "apply_link": null,
+      "rate_apr": 11.5,
+      "processing_fee_percentage": 2.0,
+      "min_credit_score": 690,
+      "min_amount": 30000,
+      "max_amount": 1500000,
+      "min_income": 20000,
+      "tenure_months_min": 12,
+      "tenure_months_max": 72,
+      "features": [
+        "Part Prepayment",
+        "Flexi Withdrawals"
+      ]
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000004",
+      "name": "Bluepeak Car Drive Loan",
+      "provider_name": "Bluepeak Bank",
+      "description": "New car loan covering up to 90% of on-road price.",
+      "logo_url": "https://placehold.co/100x100?text=BB",
+      "apply_link": null,
+      "rate_apr": 9.1,
+      "processing_fee_percentage": 1.0,
+      "min_credit_score": 680,
+      "min_amount": 100000,
+      "max_amount": 3000000,
+      "min_income": 25000,
+      "tenure_months_min": 12,
+      "tenure_months_max": 84,
+      "features": [
+        "Up to 90% Funding",
+        "Quick Processing"
+      ]
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000005",
+      "name": "Cedar Starter Loan",
+      "provider_name": "Cedar Credit",
+      "description": "Small-ticket loan for first-time borrowers with thin credit files.",
+      "logo_url": "https://placehold.co/100x100?text=CC",
+      "apply_link": null,
+      "rate_apr": 15.5,
+      "processing_fee_percentage": 2.5,
+      "min_credit_score": 600,
+      "min_amount": 10000,
+      "max_amount": 200000,
+      "min_income": 12000,
+      "tenure_months_min": 6,
+      "tenure_months_max": 36,
+      "features": [
+        "Thin-File Friendly",
+        "Minimal Docs"
+      ]
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000006",
+      "name": "Cedar Two-Wheeler Loan",
+      "provider_name": "Cedar Credit",
+      "description": "Two-wheeler loan with a low down payment.",
+      "logo_url": "https://placehold.co/100x100?text=CC",
+      "apply_link": null,
+      "rate_apr": 13.75,
+      "processing_fee_percentage": 1.5,
+      "min_credit_score": 620,
+      "min_amount": 15000,
+      "max_amount": 250000,
+      "min_income": 10000,
+      "tenure_months_min": 12,
+      "tenure_months_max": 48,
+      "features": [
+        "Low Down Payment",
+        "Fast Approval"
+      ]
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000007",
+      "name": "Driftwood Education Loan",
+      "provider_name": "Driftwood Capital",
+      "description": "Education loan for higher studies with a moratorium period.",
+      "logo_url": "https://placehold.co/100x100?text=DC",
+      "apply_link": null,
+      "rate_apr": 9.75,
+      "processing_fee_percentage": 0.0,
+      "min_credit_score": 650,
+      "min_amount": 50000,
+      "max_amount": 4000000,
+      "min_income": 0,
+      "tenure_months_min": 24,
+      "tenure_months_max": 180,
+      "features": [
+        "Moratorium Period",
+        "No Processing Fee"
+      ]
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000008",
+      "name": "Driftwood Business Growth Loan",
+      "provider_name": "Driftwood Capital",
+      "description": "Unsecured working-capital loan for small businesses.",
+      "logo_url": "https://placehold.co/100x100?text=DC",
+      "apply_link": null,
+      "rate_apr": 14.0,
+      "processing_fee_percentage": 2.0,
+      "min_credit_score": 700,
+      "min_amount": 100000,
+      "max_amount": 5000000,
+      "min_income": 50000,
+      "tenure_months_min": 12,
+      "tenure_months_max": 60,
+      "features": [
+        "Unsecured",
+        "Working Capital"
+      ]
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000009",
+      "name": "Evergreen Premier Personal Loan",
+      "provider_name": "Evergreen Lending",
+      "description": "Low-rate personal loan for high credit scores.",
+      "logo_url": "https://placehold.co/100x100?text=EL",
+      "apply_link": null,
+      "rate_apr": 9.9,
+      "processing_fee_percentage": 0.75,
+      "min_credit_score": 760,
+      "min_amount": 100000,
+      "max_amount": 4000000,
+      "min_income": 50000,
+      "tenure_months_min": 12,
+      "tenure_months_max": 60,
+      "features": [
+        "Low Rates",
+        "Priority Service"
+      ]
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000010",
+      "name": "Evergreen Debt Consolidation Loan",
+      "provider_name": "Evergreen Lending",
+      "description": "Combine existing debts into one fixed EMI.",
+      "logo_url": "https://placehold.co/100x100?text=EL",
+      "apply_link": null,
+      "rate_apr": 11.25,
+      "processing_fee_percentage": 1.5,
+      "min_credit_score": 700,
+      "min_amount": 50000,
+      "max_amount": 2000000,
+      "min_income": 30000,
+      "tenure_months_min": 12,
+      "tenure_months_max": 72,
+      "features": [
+        "Single EMI",
+        "Balance Transfer"
+      ]
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000011",
+      "name": "Falcon Instant Cash",
+      "provider_name": "Falcon Fincorp",
+      "description": "App-based instant personal loan.",
+      "logo_url": "https://placehold.co/100x100?text=FF",
+      "apply_link": null,
+      "rate_apr": 16.0,
+      "processing_fee_percentage": 3.0,
+      "min_credit_score": 650,
+      "min_amount": 5000,
+      "max_amount": 300000,
+      "min_income": 15000,
+      "tenure_months_min": 3,
+      "tenure_months_max": 24,
+      "features": [
+        "Instant Disbursal",
+        "App Based"
+      ]
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000012",
+      "name": "Falcon Used Car Loan",
+      "provider_name": "Falcon Fincorp",
+      "description": "Loan for pre-owned cars up to 7 years old.",
+      "logo_url": "https://placehold.co/100x100?text=FF",
+      "apply_link": null,
+      "rate_apr": 12.5,
+      "processing_fee_percentage": 2.0,
+      "min_credit_score": 660,
+      "min_amount": 50000,
+      "max_amount": 2000000,
+      "min_income": 20000,
+      "tenure_months_min": 12,
+      "tenure_months_max": 60,
+      "features": [
+        "Pre-owned Cars",
+        "Flexible Terms"
+      ]
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000013",
+      "name": "Granite Home Plus",
+      "provider_name": "Granite Bank",
+      "description": "Home loan with a top-up option.",
+      "logo_url": "https://placehold.co/100x100?text=GB",
+      "apply_link": null,
+      "rate_apr": 8.7,
+      "processing_fee_percentage": 0.25,
+      "min_credit_score": 720,
+      "min_amount": 1000000,
+      "max_amount": 20000000,
+      "min_income": 60000,
+      "tenure_months_min": 60,
+      "tenure_months_max": 300,
+      "features": [
+        "Top-up Option",
+        "Doorstep Service"
+      ]
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000014",
+      "name": "Granite Salary Saver Loan",
+      "provider_name": "Granite Bank",
+      "description": "Personal loan for salary-account holders.",
+      "logo_url": "https://placehold.co/100x100?text=GB",
+      "apply_link": null,
+      "rate_apr": 10.75,
+      "processing_fee_percentage": 1.0,
+      "min_credit_score": 710,
+      "min_amount": 25000,
+      "max_amount": 2500000,
+      "min_income": 25000,
+      "tenure_months_min": 6,
+      "tenure_months_max": 60,
+      "features": [
+        "Salary Account Benefit",
+        "Quick Sanction"
+      ]
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000015",
+      "name": "Harbor Gold-Backed Loan",
+      "provider_name": "Harbor Finance",
+      "description": "Secured loan against gold jewellery.",
+      "logo_url": "https://placehold.co/100x100?text=HF",
+      "apply_link": null,
+      "rate_apr": 9.5,
+      "processing_fee_percentage": 0.5,
+      "min_credit_score": 0,
+      "min_amount": 10000,
+      "max_amount": 2000000,
+      "min_income": 0,
+      "tenure_months_min": 3,
+      "tenure_months_max": 36,
+      "features": [
+        "Secured",
+        "No Credit Check"
+      ]
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000016",
+      "name": "Harbor Medical Emergency Loan",
+      "provider_name": "Harbor Finance",
+      "description": "Fast-tracked loan for medical expenses.",
+      "logo_url": "https://placehold.co/100x100?text=HF",
+      "apply_link": null,
+      "rate_apr": 12.0,
+      "processing_fee_percentage": 0.0,
+      "min_credit_score": 650,
+      "min_amount": 20000,
+      "max_amount": 1000000,
+      "min_income": 18000,
+      "tenure_months_min": 6,
+      "tenure_months_max": 48,
+      "features": [
+        "No Processing Fee",
+        "Same-day Disbursal"
+      ]
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000017",
+      "name": "Indigo Wedding Loan",
+      "provider_name": "Indigo Credit Union",
+      "description": "Personal loan for wedding expenses.",
+      "logo_url": "https://placehold.co/100x100?text=IC",
+      "apply_link": null,
+      "rate_apr": 11.0,
+      "processing_fee_percentage": 1.25,
+      "min_credit_score": 700,
+      "min_amount": 100000,
+      "max_amount": 3000000,
+      "min_income": 30000,
+      "tenure_months_min": 12,
+      "tenure_months_max": 60,
+      "features": [
+        "Flexible Tenure",
+        "No Collateral"
+      ]
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000018",
+      "name": "Indigo Home Renovation Loan",
+      "provider_name": "Indigo Credit Union",
+      "description": "Loan for home repairs and renovation.",
+      "logo_url": "https://placehold.co/100x100?text=IC",
+      "apply_link": null,
+      "rate_apr": 10.5,
+      "processing_fee_percentage": 1.0,
+      "min_credit_score": 690,
+      "min_amount": 50000,
+      "max_amount": 2500000,
+      "min_income": 25000,
+      "tenure_months_min": 12,
+      "tenure_months_max": 84,
+      "features": [
+        "Long Term",
+        "Part Prepayment"
+      ]
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000019",
+      "name": "Juniper Professional Loan",
+      "provider_name": "Juniper Capital",
+      "description": "Loan for doctors, CAs and other professionals.",
+      "logo_url": "https://placehold.co/100x100?text=JC",
+      "apply_link": null,
+      "rate_apr": 10.0,
+      "processing_fee_percentage": 1.0,
+      "min_credit_score": 730,
+      "min_amount": 200000,
+      "max_amount": 5000000,
+      "min_income": 75000,
+      "tenure_months_min": 12,
+      "tenure_months_max": 72,
+      "features": [
+        "Professionals Only",
+        "Higher Limits"
+      ]
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000020",
+      "name": "Juniper Green EV Loan",
+      "provider_name": "Juniper Capital",
+      "description": "Loan for electric two- and four-wheelers.",
+      "logo_url": "https://placehold.co/100x100?text=JC",
+      "apply_link": null,
+      "rate_apr": 8.95,
+      "processing_fee_percentage": 0.0,
+      "min_credit_score": 680,
+      "min_amount": 50000,
+      "max_amount": 2500000,
+      "min_income": 20000,
+      "tenure_months_min": 12,
+      "tenure_months_max": 84,
+      "features": [
+        "EV Discount",
+        "No Processing Fee"
+      ]
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000021",
+      "name": "Kestrel Travel Loan",
+      "provider_name": "Kestrel Bank",
+      "description": "Short-term loan for holidays and travel.",
+      "logo_url": "https://placehold.co/100x100?text=KB",
+      "apply_link": null,
+      "rate_apr": 13.0,
+      "processing_fee_percentage": 1.5,
+      "min_credit_score": 680,
+      "min_amount": 20000,
+      "max_amount": 800000,
+      "min_income": 20000,
+      "tenure_months_min": 6,
+      "tenure_months_max": 36,
+      "features": [
+        "Short Tenure",
+        "Quick Approval"
+      ]
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000022",
+      "name": "Kestrel Self-Employed Loan",
+      "provider_name": "Kestrel Bank",
+      "description": "Personal loan for self-employed applicants.",
+      "logo_url": "https://placehold.co/100x100?text=KB",
+      "apply_link": null,
+      "rate_apr": 12.75,
+      "processing_fee_percentage": 2.0,
+      "min_credit_score": 700,
+      "min_amount": 50000,
+      "max_amount": 2000000,
+      "min_income": 35000,
+      "tenure_months_min": 12,
+      "tenure_months_max": 60,
+      "features": [
+        "Self-Employed",
+        "Doorstep KYC"
+      ]
+    }
+  ]
+}

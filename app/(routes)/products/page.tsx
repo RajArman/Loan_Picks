@@ -3,6 +3,7 @@ import { TopList } from '@/components/loans/top-list';
 import { LoanFilters } from '@/components/loans/loan-filters';
 import { EmptyState } from '@/components/ui/empty-state';
 import { Suspense } from 'react';
+import { recommendLoans, type BorrowerProfile } from '@/lib/loans/eligibility';
 
 export const revalidate = 0; // Dynamic page, always fetch fresh data based on filters
 
@@ -12,6 +13,8 @@ interface ProductPageProps {
     maxApr?: string;
     minScore?: string;
     minIncome?: string;
+    amount?: string;
+    tenure?: string;
   }
 }
 
@@ -23,7 +26,21 @@ export default async function ProductsPage({ searchParams }: ProductPageProps) {
     minIncome: searchParams.minIncome ? parseInt(searchParams.minIncome) : undefined,
   };
 
-  const loans = await getAllLoans(filters);
+  const toNumber = (v?: string) => {
+    const n = v ? Number(v) : NaN;
+    return Number.isFinite(n) && n > 0 ? n : undefined;
+  };
+  const tenure = toNumber(searchParams.tenure);
+  const profile: BorrowerProfile = {
+    creditScore: filters.minScore,
+    monthlyIncome: filters.minIncome,
+    amount: toNumber(searchParams.amount),
+    tenureMonths: tenure !== undefined ? Math.round(tenure) : undefined,
+  };
+
+  // Database filters first, then eligibility (amount, tenure, affordability)
+  // and ranking by total cost of borrowing.
+  const loans = recommendLoans(await getAllLoans(filters), profile).map((r) => r.loan);
 
   return (
     <div className="container mx-auto px-4 py-8">
@@ -38,12 +55,15 @@ export default async function ProductsPage({ searchParams }: ProductPageProps) {
         {/* Right Grid: Results */}
         <div className="flex-1 space-y-6">
             <div className="flex justify-between items-center">
-                <h1 className="text-3xl font-bold">All Products</h1>
+                <div>
+                    <h1 className="text-3xl font-bold">All Products</h1>
+                    <p className="text-xs text-muted-foreground">Illustrative data: all lenders are fictional; rates are examples, not offers.</p>
+                </div>
                 <p className="text-muted-foreground">{loans.length} results found</p>
             </div>
             
             {loans.length > 0 ? (
-                <TopList loans={loans} />
+                <TopList loans={loans} profile={profile} />
             ) : (
                 <EmptyState 
                     title="No loans found" 

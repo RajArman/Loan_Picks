@@ -1,0 +1,329 @@
+{
+  "date": "2026-11-29T09:37:29.880Z",
+  "repeats": 3,
+  "port": 3200,
+  "variants": {
+    "no-debounce": {
+      "average": {
+        "inputEvents": 43,
+        "expected": 1,
+        "runs": [
+          {
+            "mountRsc": 0,
+            "rsc": 43,
+            "supabase": 43,
+            "finalParams": {
+              "maxApr": "12",
+              "minIncome": "45000",
+              "minScore": "720",
+              "search": "granite"
+            },
+            "shown": 1,
+            "correct": true
+          },
+          {
+            "mountRsc": 0,
+            "rsc": 43,
+            "supabase": 43,
+            "finalParams": {
+              "maxApr": "12",
+              "minIncome": "45000",
+              "minScore": "720",
+              "search": "granite"
+            },
+            "shown": 1,
+            "correct": true
+          },
+          {
+            "mountRsc": 0,
+            "rsc": 43,
+            "supabase": 43,
+            "finalParams": {
+              "maxApr": "12",
+              "minIncome": "45000",
+              "minScore": "720",
+              "search": "granite"
+            },
+            "shown": 1,
+            "correct": true
+          }
+        ]
+      },
+      "fast": {
+        "inputEvents": 43,
+        "expected": 1,
+        "runs": [
+          {
+            "mountRsc": 0,
+            "rsc": 43,
+            "supabase": 43,
+            "finalParams": {
+              "maxApr": "12",
+              "minIncome": "45000",
+              "minScore": "720",
+              "search": "granite"
+            },
+            "shown": 1,
+            "correct": true
+          },
+          {
+            "mountRsc": 0,
+            "rsc": 43,
+            "supabase": 43,
+            "finalParams": {
+              "maxApr": "12",
+              "minIncome": "45000",
+              "minScore": "720",
+              "search": "granite"
+            },
+            "shown": 1,
+            "correct": true
+          },
+          {
+            "mountRsc": 0,
+            "rsc": 43,
+            "supabase": 43,
+            "finalParams": {
+              "maxApr": "12",
+              "minIncome": "45000",
+              "minScore": "720",
+              "search": "granite"
+            },
+            "shown": 1,
+            "correct": true
+          }
+        ]
+      }
+    },
+    "original-500": {
+      "average": {
+        "inputEvents": 43,
+        "expected": 1,
+        "runs": [
+          {
+            "mountRsc": 0,
+            "rsc": 5,
+            "supabase": 5,
+            "finalParams": {
+              "search": "granite",
+              "minScore": "720",
+              "minIncome": "45000",
+              "maxApr": "12"
+            },
+            "shown": 1,
+            "correct": true
+          },
+          {
+            "mountRsc": 0,
+            "rsc": 5,
+            "supabase": 5,
+            "finalParams": {
+              "search": "granite",
+              "minScore": "720",
+              "minIncome": "45000",
+              "maxApr": "12"
+            },
+            "shown": 1,
+            "correct": true
+          },
+          {
+            "mountRsc": 0,
+            "rsc": 5,
+            "supabase": 5,
+            "finalParams": {
+              "search": "granite",
+              "minScore": "720",
+              "minIncome": "45000",
+              "maxApr": "12"
+            },
+            "shown": 1,
+            "correct": true
+          }
+        ]
+      },
+      "fast": {
+        "inputEvents": 43,
+        "expected": 1,
+        "runs": [
+          {
+            "mountRsc": 0,
+            "rsc": 5,
+            "supabase": 5,
+            "finalParams": {
+              "search": "granite",
+              "minScore": "720",
+              "minIncome": "45000",
+              "maxApr": "12"
+            },
+            "shown": 1,
+            "correct": true
+          },
+          {
+            "mountRsc": 0,
+            "rsc": 5,
+            "supabase": 5,
+            "finalParams": {
+              "search": "granite",
+              "minScore": "720",
+              "minIncome": "45000",
+              "maxApr": "12"
+            },
+            "shown": 1,
+            "correct": true
+          },
+          {
+            "mountRsc": 0,
+            "rsc": 5,
+            "supabase": 5,
+            "finalParams": {
+              "search": "granite",
+              "minScore": "720",
+              "minIncome": "45000",
+              "maxApr": "12"
+            },
+            "shown": 1,
+            "correct": true
+          }
+        ]
+      }
+    },
+    "current-300": {
+      "average": {
+        "inputEvents": 43,
+        "expected": 1,
+        "runs": [
+          {
+            "mountRsc": 0,
+            "rsc": 6,
+            "supabase": 6,
+            "finalParams": {
+              "maxApr": "12",
+              "minIncome": "45000",
+              "minScore": "720",
+              "search": "granite"
+            },
+            "shown": 1,
+            "correct": true
+          },
+          {
+            "mountRsc": 0,
+            "rsc": 6,
+            "supabase": 6,
+            "finalParams": {
+              "maxApr": "12",
+              "minIncome": "45000",
+              "minScore": "720",
+              "search": "granite"
+            },
+            "shown": 1,
+            "correct": true
+          },
+          {
+            "mountRsc": 0,
+            "rsc": 6,
+            "supabase": 6,
+            "finalParams": {
+              "maxApr": "12",
+              "minIncome": "45000",
+              "minScore": "720",
+              "search": "granite"
+            },
+            "shown": 1,
+            "correct": true
+          }
+        ]
+      },
+      "fast": {
+        "inputEvents": 43,
+        "expected": 1,
+        "runs": [
+          {
+            "mountRsc": 0,
+            "rsc": 6,
+            "supabase": 6,
+            "finalParams": {
+              "maxApr": "12",
+              "minIncome": "45000",
+              "minScore": "720",
+              "search": "granite"
+            },
+            "shown": 1,
+            "correct": true
+          },
+          {
+            "mountRsc": 0,
+            "rsc": 6,
+            "supabase": 6,
+            "finalParams": {
+              "maxApr": "12",
+              "minIncome": "45000",
+              "minScore": "720",
+              "search": "granite"
+            },
+            "shown": 1,
+            "correct": true
+          },
+          {
+            "mountRsc": 0,
+            "rsc": 6,
+            "supabase": 6,
+            "finalParams": {
+              "maxApr": "12",
+              "minIncome": "45000",
+              "minScore": "720",
+              "search": "granite"
+            },
+            "shown": 1,
+            "correct": true
+          }
+        ]
+      }
+    }
+  },
+  "workloads": [
+    {
+      "profile": "average",
+      "settings": {
+        "gap": [
+          90,
+          200
+        ],
+        "hesitation": 0.12,
+        "pause": [
+          350,
+          650
+        ],
+        "seed": 42
+      },
+      "inputEvents": 43,
+      "final": {
+        "search": "granite",
+        "minScore": "720",
+        "minIncome": "45000",
+        "maxApr": "12"
+      }
+    },
+    {
+      "profile": "fast",
+      "settings": {
+        "gap": [
+          60,
+          140
+        ],
+        "hesitation": 0.05,
+        "pause": [
+          350,
+          650
+        ],
+        "seed": 7
+      },
+      "inputEvents": 43,
+      "final": {
+        "search": "granite",
+        "minScore": "720",
+        "minIncome": "45000",
+        "maxApr": "12"
+      }
+    }
+  ]
+}

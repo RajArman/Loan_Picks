@@ -20,6 +20,7 @@ export default async function Home() {
         <div>
             <h1 className="text-3xl font-bold tracking-tight">Dashboard</h1>
             <p className="text-muted-foreground">Your personalized loan recommendations overview.</p>
+            <p className="text-xs text-muted-foreground">Illustrative data: all lenders are fictional; rates are examples, not offers.</p>
         </div>
         <Button variant="outline" asChild>
             <Link href="/products">
